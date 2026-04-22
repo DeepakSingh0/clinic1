@@ -1,0 +1,1056 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Best Clinic in Patna | Dr | Trusted Healthcare</title>
+    <meta name="description" content="Looking for the best medical clinic in Patna? Get quality healthcare, standard checkups, diabetes care, and more by Dr. Rajesh Kumar (MBBS, MD). Book your appointment today!">
+    <meta name="keywords" content="Best Clinic in Patna, Doctor in Patna, Medical Clinic Patna, Diabetes Care Patna, Child Healthcare Patna, Dr Rajesh Kumar">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Schema Markup for Local Medical Clinic -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "MedicalClinic",
+      "name": "Medical Clinic",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "patna",
+        "addressLocality": "Patna",
+        "addressRegion": "Bihar",
+        "postalCode": "800001",
+        "addressCountry": "IN"
+      },
+      "telephone": "+91-9876543210",
+      "url": "https://www.exampleclinic.com",
+      "logo": "https://images.unsplash.com/photo-1532938911079-1b06ac7ceec7?q=80&w=200&auto=format&fit=crop",
+      "medicalSpecialty": ["General Practice", "Cardiovascular", "Pediatric"],
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+          "opens": "09:00",
+          "closes": "20:00"
+        }
+      ]
+    }
+    </script>
+
+    <style>
+        /* CSS Variables */
+        :root {
+            --primary-blue: #1A56DB;
+            --primary-hover: #1E40AF;
+            --secondary-green: #059669; /* Trust/Health Green */
+            --light-bg: #F3F4F6;
+            --white: #FFFFFF;
+            --text-dark: #111827;
+            --text-muted: #4B5563;
+            --transition: 0.3s ease-in-out;
+        }
+
+        /* Reset & Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            color: var(--text-muted);
+            line-height: 1.6;
+            background-color: var(--light-bg);
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            color: var(--text-dark);
+            font-weight: 700;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .section-padding {
+            padding: 80px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.2rem;
+            margin-bottom: 10px;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            color: var(--primary-blue);
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            font-size: 0.9rem;
+            margin-bottom: 40px;
+        }
+
+        /* Buttons */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 12px 28px;
+            border-radius: 50px;
+            font-weight: 600;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            transition: var(--transition);
+            cursor: pointer;
+            border: none;
+            gap: 10px;
+        }
+
+        .btn-primary {
+            background-color: var(--primary-blue);
+            color: var(--white);
+            box-shadow: 0 4px 15px rgba(26, 86, 219, 0.2);
+        }
+
+        .btn-primary:hover {
+            background-color: var(--primary-hover);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(26, 86, 219, 0.3);
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            color: var(--primary-blue);
+            border: 2px solid var(--primary-blue);
+        }
+
+        .btn-outline:hover {
+            background-color: var(--primary-blue);
+            color: var(--white);
+        }
+
+        /* Top Bar */
+        .top-bar {
+            background-color: var(--primary-blue);
+            color: var(--white);
+            padding: 8px 0;
+            font-size: 0.85rem;
+        }
+
+        .top-bar .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .top-bar-info {
+            display: flex;
+            gap: 20px;
+        }
+
+        .top-bar-info i {
+            margin-right: 5px;
+        }
+
+        /* Header / Navbar */
+        header {
+            background-color: var(--white);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 0;
+        }
+
+        .brand-logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: var(--text-dark);
+        }
+
+        .brand-logo i {
+            color: var(--secondary-green);
+            font-size: 2rem;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 30px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            font-weight: 500;
+            transition: var(--transition);
+        }
+
+        .nav-links a:hover {
+            color: var(--primary-blue);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(255, 255, 255, 0.80), rgba(255, 255, 255, 0.80)), url('https://wallpapers.com/images/featured/hd-medical-woaib193g5o6sx5g.jpg') center/cover;
+            padding: 120px 0;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            line-height: 1.2;
+            margin-bottom: 20px;
+            color: var(--text-dark);
+        }
+
+        .hero h1 span {
+            color: var(--primary-blue);
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin: 0 auto 40px;
+            color: var(--text-dark);
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        /* About Section */
+        .about-wrap {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+            background: var(--white);
+        }
+        
+        .about-image {
+            position: relative;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+        }
+
+        .about-content h2 {
+            font-size: 2.2rem;
+            margin-bottom: 20px;
+        }
+
+        .about-content p {
+            margin-bottom: 20px;
+        }
+
+        .feature-list {
+            list-style: none;
+            margin-bottom: 30px;
+        }
+
+        .feature-list li {
+            display: flex;
+            align-items: center;
+            margin-bottom: 12px;
+            font-weight: 500;
+            color: var(--text-dark);
+        }
+
+        .feature-list li i {
+            color: var(--secondary-green);
+            background: rgba(5, 150, 105, 0.1);
+            padding: 8px;
+            border-radius: 50%;
+            margin-right: 15px;
+            font-size: 0.9rem;
+        }
+
+        /* Doctor Profile */
+        .doctor-section {
+            background-color: var(--light-bg);
+        }
+
+        .doctor-card {
+            background: var(--white);
+            border-radius: 20px;
+            padding: 40px;
+            display: grid;
+            grid-template-columns: 350px 1fr;
+            gap: 40px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+            align-items: center;
+        }
+
+        .doc-img {
+            border-radius: 20px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+
+        .doc-info h3 {
+            font-size: 2rem;
+            color: var(--primary-blue);
+            margin-bottom: 5px;
+        }
+
+        .doc-info .qualifications {
+            font-weight: 600;
+            color: var(--text-dark);
+            margin-bottom: 15px;
+        }
+
+        .doc-stats {
+            display: flex;
+            gap: 30px;
+            margin-top: 25px;
+            padding-top: 25px;
+            border-top: 1px solid #E5E7EB;
+        }
+
+        .doc-stat-box h4 {
+            font-size: 1.5rem;
+            color: var(--secondary-green);
+        }
+
+        /* Services */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 30px;
+        }
+
+        .service-card {
+            background: var(--white);
+            padding: 35px 25px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.03);
+            transition: var(--transition);
+            border-bottom: 4px solid transparent;
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            border-bottom: 4px solid var(--primary-blue);
+            box-shadow: 0 10px 25px rgba(26, 86, 219, 0.1);
+        }
+
+        .service-icon {
+            width: 70px;
+            height: 70px;
+            background: rgba(26, 86, 219, 0.05);
+            color: var(--primary-blue);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            margin: 0 auto 20px;
+        }
+
+        /* Why Choose Us */
+        .why-choose-wrap {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            background: var(--primary-blue);
+            color: var(--white);
+            border-radius: 20px;
+            overflow: hidden;
+        }
+
+        .why-img {
+            background: url('https://images.unsplash.com/photo-1538108149393-fbbd81895907?q=80&w=2128&auto=format&fit=crop') center/cover;
+            min-height: 400px;
+        }
+
+        .why-content {
+            padding: 60px 50px;
+        }
+
+        .why-content h2 {
+            color: var(--white);
+            font-size: 2.2rem;
+            margin-bottom: 30px;
+        }
+
+        .why-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 25px;
+        }
+
+        .why-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 15px;
+        }
+
+        .why-item i {
+            font-size: 1.5rem;
+            color: #60A5FA; /* light blue */
+        }
+
+        .why-item h4 {
+            color: var(--white);
+            font-size: 1.1rem;
+            margin-bottom: 5px;
+        }
+
+        .why-item p {
+            font-size: 0.9rem;
+            color: #D1D5DB;
+        }
+
+        /* Appointment & Contact */
+        .contact-wrap {
+            display: grid;
+            grid-template-columns: 1fr 1.5fr;
+            gap: 40px;
+        }
+
+        .contact-info-card {
+            background: var(--white);
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+        }
+
+        .info-block {
+            display: flex;
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        .info-block i {
+            background: rgba(26, 86, 219, 0.1);
+            color: var(--primary-blue);
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            flex-shrink: 0;
+        }
+
+        .info-block h4 {
+            margin-bottom: 5px;
+        }
+
+        .appointment-form {
+            background: var(--white);
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+        }
+
+        .form-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-bottom: 20px;
+        }
+
+        .input-group {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .input-group label {
+            font-weight: 500;
+            color: var(--text-dark);
+        }
+
+        .input-group input, .input-group textarea, .input-group select {
+            padding: 12px 15px;
+            border: 1px solid #D1D5DB;
+            border-radius: 8px;
+            font-family: inherit;
+            outline: none;
+            transition: var(--transition);
+        }
+
+        .input-group input:focus, .input-group textarea:focus, .input-group select:focus {
+            border-color: var(--primary-blue);
+            box-shadow: 0 0 0 3px rgba(26, 86, 219, 0.1);
+        }
+
+        /* Testimonials */
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .testimonial-card {
+            background: var(--white);
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.03);
+            position: relative;
+        }
+
+        .quote-icon {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            font-size: 2rem;
+            color: rgba(26, 86, 219, 0.1);
+        }
+
+        .stars {
+            color: #F59E0B;
+            margin-bottom: 15px;
+        }
+
+        .review-text {
+            font-style: italic;
+            margin-bottom: 20px;
+        }
+
+        .patient-name {
+            font-weight: 700;
+            color: var(--text-dark);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--text-dark);
+            color: #9CA3AF;
+            padding: 70px 0 30px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr;
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer-brand h3 {
+            color: var(--white);
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .footer-brand h3 i {
+            color: var(--secondary-green);
+        }
+
+        .footer-brand p {
+            max-width: 300px;
+            margin-bottom: 20px;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 15px;
+        }
+
+        .social-links a {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: rgba(255,255,255,0.1);
+            color: var(--white);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: var(--transition);
+        }
+
+        .social-links a:hover {
+            background: var(--primary-blue);
+        }
+
+        .footer-links h4 {
+            color: var(--white);
+            font-size: 1.2rem;
+            margin-bottom: 20px;
+        }
+
+        .footer-links ul {
+            list-style: none;
+        }
+
+        .footer-links ul li {
+            margin-bottom: 10px;
+        }
+
+        .footer-links ul li a {
+            transition: var(--transition);
+        }
+
+        .footer-links ul li a:hover {
+            color: var(--white);
+            padding-left: 5px;
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            font-size: 0.9rem;
+        }
+
+        /* Floating UI Elements */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background-color: #25D366;
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 30px;
+            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4);
+            z-index: 100;
+            transition: var(--transition);
+            animation: pulse-green 2s infinite;
+        }
+
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+        }
+
+        .mobile-sticky-call {
+            display: none;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background: var(--primary-blue);
+            color: white;
+            text-align: center;
+            padding: 15px;
+            font-weight: 600;
+            z-index: 99;
+            box-shadow: 0 -2px 10px rgba(0,0,0,0.1);
+        }
+
+        @keyframes pulse-green {
+            0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.5); }
+            70% { box-shadow: 0 0 0 15px rgba(37, 211, 102, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+        }
+
+        /* Responsive */
+        @media (max-width: 992px) {
+            .about-wrap, .doctor-card, .why-choose-wrap, .contact-wrap {
+                grid-template-columns: 1fr;
+            }
+            .why-img { min-height: 250px; }
+            .hero h1 { font-size: 2.8rem; }
+        }
+
+        @media (max-width: 768px) {
+            .top-bar { display: none; }
+            .nav-links { display: none; } /* Mobile menu toggle logic should go here */
+            .hero { padding: 80px 0; }
+            .hero-buttons { flex-direction: column; }
+            .form-grid { grid-template-columns: 1fr; }
+            .footer-grid { grid-template-columns: 1fr; text-align: center; }
+            .footer-brand p { margin: 0 auto 20px; }
+            .social-links { justify-content: center; }
+            
+            /* Enable sticky button on mobile */
+            .mobile-sticky-call { display: block; }
+            .whatsapp-float { bottom: 80px; } /* Adjust for sticky bar */
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="top-bar-info">
+                <span><i class="fas fa-map-marker-alt"></i> Patna, Bihar</span>
+                <span><i class="fas fa-clock"></i> Mon - Sat: 9:00 AM - 8:00 PM</span>
+            </div>
+            <div>
+                <a href="tel:+919876543210"><i class="fas fa-phone-alt"></i> +91-9876543210</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="container navbar">
+            <a href="#" class="brand-logo">
+                <i class="fas fa-stethoscope"></i>
+                Clinic
+            </a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#doctor">Our Doctor</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#testimonials">Reviews</a></li>
+            </ul>
+            <a href="#appointment" class="btn btn-primary" style="display: none;">Book Now</a>
+            <a href="#appointment" class="btn btn-primary btn-desktop">Book Appointment</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>Trusted Healthcare in <span>Patna</span></h1>
+            <p>Quality treatment with experienced doctors. We are dedicated to providing compassionate, comprehensive, and affordable healthcare for you and your family.</p>
+            <div class="hero-buttons">
+                <a href="#appointment" class="btn btn-primary">Book Appointment</a>
+                <a href="tel:+919876543210" class="btn btn-outline"><i class="fas fa-phone-alt"></i> Call Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section-padding bg-white">
+        <div class="container">
+            <div class="about-wrap">
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1581594693702-fbdc51b2763b?q=80&w=1470&auto=format&fit=crop" alt="Modern Medical Clinic Patna">
+                </div>
+                <div class="about-content">
+                    <h5 class="section-subtitle" style="text-align: left;">Welcome to Our Clinic</h5>
+                    <h2>Your Health is Our First Priority</h2>
+                    <p>At our Clinic, we bridge the gap between quality healthcare and local accessibility. With state-of-the-art facilities and a deeply patient-centric approach, we ensure that every visit is comfortable, hygienic, and thoroughly professional.</p>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check"></i> 10+ Years of Trusted Medical Experience</li>
+                        <li><i class="fas fa-check"></i> 100% Focus on Hygiene and Safety</li>
+                        <li><i class="fas fa-check"></i> Accurate Diagnosis & Fast Treatment</li>
+                        <li><i class="fas fa-check"></i> Friendly, Patient-First Care Environment</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Doctor Profile section -->
+    <section id="doctor" class="section-padding doctor-section">
+        <div class="container">
+            <h5 class="section-subtitle">Meet Your Doctor</h5>
+            <h2 class="section-title">Specialized Care You Can Trust</h2>
+            
+            <div class="doctor-card" style="margin-top: 40px;">
+                <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?q=80&w=1470&auto=format&fit=crop" alt="Dr. Rajesh Kumar" class="doc-img">
+                <div class="doc-info">
+                    <h3>Dr. Rajesh Kumar</h3>
+                    <div class="qualifications">MBBS, MD (General Medicine)</div>
+                    <p>Dr. Rajesh Kumar is a heavily respected physician in Patna with over a decade of experience treating thousands of patients. Known for his friendly demeanor and precise diagnostic skills, he ensures every patient fully understands their health condition and treatment plan.</p>
+                    
+                    <div class="doc-stats">
+                        <div class="doc-stat-box">
+                            <h4>10+</h4>
+                            <p>Years Exp.</p>
+                        </div>
+                        <div class="doc-stat-box">
+                            <h4>5000+</h4>
+                            <p>Patients Treated</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section-padding bg-white">
+        <div class="container">
+            <h5 class="section-subtitle">Our Services</h5>
+            <h2 class="section-title">Comprehensive Medical Care</h2>
+            
+            <div class="services-grid" style="margin-top: 50px;">
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-stethoscope"></i></div>
+                    <h4>General Checkup</h4>
+                    <p>Routine medical exams and overall health monitoring to keep you healthy.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-tint"></i></div>
+                    <h4>Diabetes Care</h4>
+                    <p>Expert consultation for blood sugar monitoring and long-term diabetes management.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-heartbeat"></i></div>
+                    <h4>Blood Pressure</h4>
+                    <p>Hypertension diagnosis, personalized diet planning, and medication control.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-baby"></i></div>
+                    <h4>Child Healthcare</h4>
+                    <p>Pediatric checkups, fever management, and nutritional advice for kids.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-virus"></i></div>
+                    <h4>Fever & Infection</h4>
+                    <p>Quick diagnosis and rapid treatment for viral fevers, flu, and bacterial infections.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-band-aid"></i></div>
+                    <h4>Minor Injuries</h4>
+                    <p>Immediate treatment for minor cuts, burns, wounds, and general first aid.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-microscope"></i></div>
+                    <h4>Lab Tests</h4>
+                    <p>Quick and convenient prescription access for essential blood tests and diagnostics.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-lungs"></i></div>
+                    <h4>Asthma & Allergies</h4>
+                    <p>Expert breathing assessments and long-term care plans for asthma patients.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="why-choose-wrap">
+                <div class="why-img"></div>
+                <div class="why-content">
+                    <h5 class="section-subtitle" style="color: #93C5FD; text-align: left;">Why Choose Us?</h5>
+                    <h2>Bringing Expert Care to Patna</h2>
+                    <div class="why-grid">
+                        <div class="why-item">
+                            <i class="fas fa-user-md"></i>
+                            <div>
+                                <h4>Experienced Doctor</h4>
+                                <p>Proven expertise in handling diverse cases.</p>
+                            </div>
+                        </div>
+                        <div class="why-item">
+                            <i class="fas fa-wallet"></i>
+                            <div>
+                                <h4>Affordable Treatment</h4>
+                                <p>Quality healthcare without the heavy financial burden.</p>
+                            </div>
+                        </div>
+                        <div class="why-item">
+                            <i class="fas fa-calendar-check"></i>
+                            <div>
+                                <h4>Easy Appointments</h4>
+                                <p>No huge queues; simple WhatsApp booking.</p>
+                            </div>
+                        </div>
+                        <div class="why-item">
+                            <i class="fas fa-broom"></i>
+                            <div>
+                                <h4>Hygienic Environment</h4>
+                                <p>Strict sanitation protocols followed daily.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Appointment & Contact -->
+    <section id="appointment" class="section-padding bg-light">
+        <div class="container">
+            <div class="contact-wrap">
+                <!-- Info -->
+                <div class="contact-info-card">
+                    <h3 style="font-size: 1.8rem; margin-bottom: 30px;">Get in Touch</h3>
+                    
+                    <div class="info-block">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Clinic Location</h4>
+                            <p>Ground Floor, Main Road,<br>patna, Patna, Bihar 800001</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-block">
+                        <i class="fas fa-phone-alt"></i>
+                        <div>
+                            <h4>Phone Number</h4>
+                            <p>+91-9876543210</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-block">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Working Hours</h4>
+                            <p>Monday - Saturday: 9:00 AM - 8:00 PM<br>Sunday: Closed</p>
+                        </div>
+                    </div>
+
+                    <!-- Placeholder for GMaps -->
+                    <div style="background: #E5E7EB; height: 150px; border-radius: 10px; display: flex; align-items: center; justify-content: center; color: var(--text-muted);">
+                        <i class="fas fa-map" style="margin-right: 10px;"></i> [Google Maps Embed]
+                    </div>
+                </div>
+
+                <!-- Form -->
+                <div class="appointment-form">
+                    <h3 style="font-size: 1.8rem; margin-bottom: 10px;">Book an Appointment</h3>
+                    <p style="margin-bottom: 30px;">Fill the form below or <a href="https://wa.me/919876543210" style="color: var(--secondary-green); font-weight: 600;">book instantly via WhatsApp</a>.</p>
+                    
+                    <form action="#" method="POST">
+                        <div class="form-grid">
+                            <div class="input-group">
+                                <label>Patient Name</label>
+                                <input type="text" placeholder="Enter full name" required>
+                            </div>
+                            <div class="input-group">
+                                <label>Phone Number</label>
+                                <input type="tel" placeholder="10-digit mobile number" required>
+                            </div>
+                        </div>
+                        <div class="input-group" style="margin-bottom: 20px;">
+                            <label>Service Needed</label>
+                            <select required>
+                                <option value="">Select Service</option>
+                                <option value="general">General Checkup</option>
+                                <option value="diabetes">Diabetes Care</option>
+                                <option value="fever">Fever & Infection</option>
+                                <option value="other">Other / Not Sure</option>
+                            </select>
+                        </div>
+                        <div class="input-group" style="margin-bottom: 30px;">
+                            <label>Message (Optional)</label>
+                            <textarea rows="4" placeholder="Briefly describe your symptoms..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Confirm Booking</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="section-padding bg-white">
+        <div class="container">
+            <h5 class="section-subtitle">Patient Feedback</h5>
+            <h2 class="section-title">What Our Patients Say</h2>
+            
+            <div class="testimonials-grid" style="margin-top: 50px;">
+                <div class="testimonial-card">
+                    <i class="fas fa-quote-right quote-icon"></i>
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="review-text">"Dr. Rajesh is very polite. Unhone meri bimari ko acche se samjha aur bahut kam dawaiyon mein thik kar diya. Highly recommend this clinic in Patna!"</p>
+                    <div class="patient-name">- Amit Sharma, patna</div>
+                </div>
+                <div class="testimonial-card">
+                    <i class="fas fa-quote-right quote-icon"></i>
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="review-text">"Very clean and hygienic clinic. Bahut asaani se appointment mil gaya aur waiting bhi nahi karni padi. Doctor saaf saaf sab samjhate hain."</p>
+                    <div class="patient-name">- Neha Gupta, Patliputra</div>
+                </div>
+                <div class="testimonial-card">
+                    <i class="fas fa-quote-right quote-icon"></i>
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p class="review-text">"Best experience for standard checkups. Affordable fees and the doctor doesn't rush you. The staff is also very helpful."</p>
+                    <div class="patient-name">- Vikas Singh, Patna</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h3><i class="fas fa-stethoscope"></i> Clinic</h3>
+                    <p>Providing trusted, affordable, and high-quality healthcare to the residents of Patna.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#doctor">Dr. Rajesh Kumar</a></li>
+                        <li><a href="#services">Our Services</a></li>
+                        <li><a href="#appointment">Book Appointment</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt" style="margin-right: 8px;"></i> patna, Patna</li>
+                        <li><i class="fas fa-phone-alt" style="margin-right: 8px;"></i> +91-9876543210</li>
+                        <li><i class="fas fa-envelope" style="margin-right: 8px;"></i> care@clinic.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2024 Clinic Patna. All Rights Reserved. Designed for Trust.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Elements -->
+    
+    <!-- Desktop/Global WhatsApp Floating Button -->
+    <a href="https://wa.me/919876543210?text=Hi, I want to book an appointment with Dr. Rajesh Kumar." class="whatsapp-float" target="_blank" title="Book via WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Mobile Sticky Call Button -->
+    <a href="tel:+919876543210" class="mobile-sticky-call">
+        <i class="fas fa-phone-alt"></i> Tap to Call Doctor
+    </a>
+
+</body>
+</html>
